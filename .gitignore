@@ -1,0 +1,44 @@
+# C/C++ build artifacts
+*.exe
+*.obj
+*.o
+*.out
+*.pdb
+*.ilk
+*.idb
+*.suo
+*.user
+*.dll
+*.lib
+*.a
+*.so
+.vs/
+Debug/
+Release/
+x64/
+x86/
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# IDE and operating system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+config.local.*
